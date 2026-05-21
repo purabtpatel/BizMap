@@ -12,7 +12,10 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "BizMap uses your location to show nearby leads and plan routes."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -26,8 +29,15 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
+    "scheme": "bizmap",
     "plugins": [
-      "expo-router"
-    ]
+      "expo-router",
+      "expo-secure-store",
+      "expo-web-browser",
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
   }
 }
